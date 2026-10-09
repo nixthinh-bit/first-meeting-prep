@@ -1,6 +1,21 @@
 # first-meeting-prep
 
+[English](README.md) | **Tiếng Việt**
+
 Một skill cho Claude Code giúp người làm sales chuẩn bị cho buổi họp đầu tiên với khách mới.
+
+## Demo
+
+Lệnh: `/first-meeting-prep Starlink Vietnam`, mục tiêu "qualify nhu cầu", chưa biết ai dự họp, chạy
+với profile Lark.
+
+[![Brief họp đầu cho Starlink Services Vietnam, đăng thành Lark Doc](assets/demo-brief.webp)](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
+
+Mở [brief đầy đủ trên Lark Doc](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
+hoặc đọc [bản Markdown](examples/starlink-first-meeting-brief.md). Hãy để ý cách brief xử lý chỗ
+thiếu bằng chứng: chưa biết người dự họp nên nó liệt kê các vai trò cần xác định. Số nhân sự và đối
+tác ghi "Not found in retrieved sources". Mỗi mục sản phẩm khớp là một giả thuyết kèm câu hỏi để
+kiểm tra. Dữ kiện được lấy ngày 2026-10-10 và có thể đã cũ.
 
 Bạn đưa tên một công ty. Skill đi research trên web, cho bạn thấy cái gì tìm được và cái gì không
 tìm được, rồi viết một bản brief dài một đến hai trang để đọc trong năm phút trước giờ họp. Brief
@@ -89,19 +104,6 @@ Cách skill giữ cho kết quả trung thực:
 - Cái gì chỉ là suy luận thì gắn nhãn **H** (giả thuyết) và kèm câu hỏi để kiểm tra.
 - Câu hỏi đi trước, claim về sản phẩm đi sau và tối đa ba mục.
 - Chỗ trống cũng là một kết quả. "Chưa xác định được ai giữ ngân sách" là thông tin sales làm được việc.
-
-## Demo
-
-Lệnh: `/first-meeting-prep Starlink Vietnam`, mục tiêu "qualify nhu cầu", chưa biết ai dự họp, chạy
-với profile Lark.
-
-[![Brief họp đầu cho Starlink Services Vietnam, đăng thành Lark Doc](assets/demo-brief.webp)](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
-
-Mở [brief đầy đủ trên Lark Doc](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
-hoặc đọc [bản Markdown](examples/starlink-first-meeting-brief.md). Hãy để ý cách brief xử lý chỗ
-thiếu bằng chứng: chưa biết người dự họp nên nó liệt kê các vai trò cần xác định. Số nhân sự và đối
-tác ghi "Not found in retrieved sources". Mỗi mục sản phẩm khớp là một giả thuyết kèm câu hỏi để
-kiểm tra. Dữ kiện được lấy ngày 2026-10-10 và có thể đã cũ.
 
 ## Adapter giao nhận
 

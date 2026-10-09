@@ -1,6 +1,21 @@
 # first-meeting-prep
 
+**English** | [Tiếng Việt](README.vi.md)
+
 A Claude Code skill that prepares a seller for a first meeting with a new prospect.
+
+## Demo
+
+Prompt: `/first-meeting-prep Starlink Vietnam`, goal "qualify what they need", no attendees known,
+run with the Lark profile.
+
+[![A first-meeting brief for Starlink Services Vietnam, published as a Lark Doc](assets/demo-brief.webp)](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
+
+Open the [full brief as a Lark Doc](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
+or read the [Markdown copy](examples/starlink-first-meeting-brief.md). Notice what it does when
+evidence is missing: attendees are unknown, so it lists the roles to identify. Headcount and partners
+are "Not found in retrieved sources". Every fit item is a hypothesis with a question that tests it.
+The facts were retrieved on 2026-10-10 and may be out of date.
 
 Give it a company name. It researches the web, shows you what it found and what it could not find,
 and writes a one to two page brief you can read in five minutes before the call. The brief covers
@@ -88,19 +103,6 @@ How it stays honest:
 - Anything inferred is marked **H** (hypothesis) and comes with the question that tests it.
 - Questions come first and product claims second, capped at three.
 - A gap is a result. "We could not identify who owns the budget" is something a seller can act on.
-
-## Demo
-
-Prompt: `/first-meeting-prep Starlink Vietnam`, goal "qualify what they need", no attendees known,
-run with the Lark profile.
-
-[![A first-meeting brief for Starlink Services Vietnam, published as a Lark Doc](assets/demo-brief.webp)](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
-
-Open the [full brief as a Lark Doc](https://thinhle1.sg.larksuite.com/wiki/FwAywxCx3icColksNFAlaSEeg6c)
-or read the [Markdown copy](examples/starlink-first-meeting-brief.md). Notice what it does when
-evidence is missing: attendees are unknown, so it lists the roles to identify. Headcount and partners
-are "Not found in retrieved sources". Every fit item is a hypothesis with a question that tests it.
-The facts were retrieved on 2026-10-10 and may be out of date.
 
 ## Delivery adapters
 
